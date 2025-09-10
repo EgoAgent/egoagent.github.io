@@ -138,7 +138,7 @@
   <div class="container is-max-desktop">
     <div class="hero-body">
       <video id="teaser" autoplay muted loop playsinline width="90%">
-        <source src="./static/videos/EgoAgent_Pipeline.mp4"
+        <source src="./static/videos/EgoAgent_Pipeline_720p.mp4"
                 type="video/mp4">
       </video>
       <h2 class="subtitle has-text-centered">
@@ -211,12 +211,13 @@
         <h3 class="title is-4">Synergy between the Three Learning Tasks</h3>
         <div class="content has-text-justified">
           <p>
-              We demonstrate that removing any one of the three tasks during training (lines b–d),
+              We demonstrate that removing any one of the three tasks (<span class="ability3">prediction</span>,
+              <span class="ability2">action</span>, and <span class="ability1">representation</span>) during training (lines b–d),
               or training on a single task alone (lines e–g),
               reduces baseline performance.
               Additionally, we find that learning in a high-level semantic feature space reduces
               the overall difficulty of the learning process compared to learning in a
-              pixel-level latent space (lines h-i).
+              pixel-level latent space from VQGAN (lines h-i).
           </p>
         </div>
           <div class="column has-text-centered">
@@ -227,12 +228,10 @@
         <br/>
 
 
-        <h3 class="title is-4">Feature Map and Action Visualization</h3>
+        <h3 class="title is-4">Feature Map and 3D Action Visualization</h3>
         <div class="content has-text-justified">
           <p>
             EgoAgent can extract semantic features from egocentric RGB images and predict the next 3D human action.
-              It also predicts the global semantics of the next world state after the action is taken.
-              These predicted states can be interpreted and verified through image retrieval within the video.
           </p>
         </div>
         <div class="content has-text-centered">
@@ -274,7 +273,7 @@
               </video>
         </div>
 
-      <h3 class="title is-4">World Model</h3>
+      <h3 class="title is-4">World Model Predictions in Learned Semantic Space</h3>
       <div class="content has-text-justified">
           <p>
               EgoAgent also predicts the global semantics of the next world state after the predicted action is taken.
