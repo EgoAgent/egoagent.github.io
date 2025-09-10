@@ -51,29 +51,29 @@
           <h1 class="title is-1 publication-title">EgoAgent: A Joint Predictive Agent Model in Egocentric Worlds</h1>
           <div class="is-size-5 publication-authors">
             <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=qdz9QGcAAAAJ&hl=en">Lu Chen</a><sup>1</sup>,</span>
+              <a href="https://scholar.google.com/citations?user=qdz9QGcAAAAJ&hl=en">Lu Chen</a><sup>&nbsp;1*</sup>,</span>
             <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=CQGaGMAAAAAJ&hl=en">Yizhou Wang</a><sup>2</sup>,</span>
+              <a href="https://scholar.google.com/citations?user=CQGaGMAAAAAJ&hl=en">Yizhou Wang</a><sup>&nbsp;2*</sup>,</span>
             <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&hl=en">Shixiang Tang</a><sup>2</sup>,</span>
+              <a href="https://scholar.google.com/citations?user=TJ4ihdkAAAAJ&hl=en">Shixiang Tang</a><sup>&nbsp;2†</sup>,</span>
             </span>
             <span class="author-block">
-              <a href="https://openreview.net/profile?id=~Qianhong_Ma1">Qianhong Ma</a><sup>3</sup>,</span>
+              <a href="https://openreview.net/profile?id=~Qianhong_Ma1">Qianhong Ma</a><sup>&nbsp;3</sup>,</span>
             </span>
             <span class="author-block">
-              <a href="https://tonghe90.github.io/">Tong He</a><sup>4</sup>,</span>
+              <a href="https://tonghe90.github.io/">Tong He</a><sup>&nbsp;4</sup>,</span>
             </span>
             <span class="author-block">
-              <a href="https://wlouyang.github.io/">Wanli Ouyang</a><sup>2</sup>,</span>
+              <a href="https://wlouyang.github.io/">Wanli Ouyang</a><sup>&nbsp;2</sup>,</span>
             </span>
             <span class="author-block">
-              <a href="https://www.xzhou.me/">Xiaowei Zhou</a><sup>1</sup>,</span>
-            </span>
-              <span class="author-block">
-              <a href="http://www.cad.zju.edu.cn/home/bao/">Hujun Bao</a><sup>1</sup>,</span>
+              <a href="https://www.xzhou.me/">Xiaowei Zhou</a><sup>&nbsp;1</sup>,</span>
             </span>
               <span class="author-block">
-              <a href="https://pengsida.net/">Sida Peng</a><sup>1</sup>
+              <a href="http://www.cad.zju.edu.cn/home/bao/">Hujun Bao</a><sup>&nbsp;1</sup>,</span>
+            </span>
+              <span class="author-block">
+              <a href="https://pengsida.net/">Sida Peng</a><sup>&nbsp;1†</sup>
             </span>
           </div>
 
@@ -83,6 +83,10 @@
             <span class="author-block"><sup>3</sup>Shanghai Jiao Tong University,</span>
             <span class="author-block"><sup>4</sup>Shanghai Artificial Intelligence Laboratory</span>
           </div>
+
+            <div class="publication-conference" style="font-size: 1.5em; line-height: 1.5; padding-top: 0.5em;">
+                <b>ICCV 2025</b>
+            </div>
 
           <div class="column has-text-centered">
             <div class="publication-links">
@@ -144,7 +148,7 @@
       <h2 class="subtitle has-text-centered">
         EgoAgent jointly learns (i) <span class="ability1"> visual representations of egocentric observations</span>,
           (ii) <span class="ability2"> 3D human action prediction through skeletal motion</span>, and
-          (iii) <span class="ability3"> future world state prediction in feature space</span>.
+          (iii) <span class="ability3"> future world state prediction in semantic feature space</span>.
           We demonstrate that these three capabilities can be acquired through
           imitation of real-world human interactions and experiences.
       </h2>
@@ -217,7 +221,7 @@
               reduces baseline performance.
               Additionally, we find that learning in a high-level semantic feature space reduces
               the overall difficulty of the learning process compared to learning in a
-              pixel-level latent space from VQGAN (lines h-i).
+              pixel-level latent space from a pretrained VQGAN (lines h-i).
           </p>
         </div>
           <div class="column has-text-centered">
@@ -292,8 +296,8 @@
       <div class="content has-text-justified">
           <p>
               We freeze the pretrained EgoAgent vision-action backbone and add a three-layer MLP as the policy network
-              to train on the TriFinger benchmark. EgoAgent achieves the highest success rates compared to
-              vision-only representation models, such as DINO and DoRA, trained on egocentric datasets.
+              to train on the <a href="https://github.com/facebookresearch/eai-vc/tree/main/cortexbench/trifinger_vc">TriFinger</a> benchmark. EgoAgent achieves the highest success rates compared to
+              vision-only representation models, such as DINO and <a href="https://shashankvkt.github.io/dora">DoRA</a>, trained on egocentric datasets.
           </p>
       </div>
       <div class="content has-text-centered">
